@@ -123,7 +123,8 @@ connector per client workspace; each reads only its own client.
 | `get_ai_ranking` | One ranking as its page shows it, for example [the best CRM software](https://botlum.com/ai-rankings/sales/best-crm-software/). |
 
 Full descriptions and parameters: [MCP tools](https://botlum.com/docs/api/mcp-tools/). The same data is in the
-[REST API](https://botlum.com/docs/api/reference/).
+[REST API](https://botlum.com/docs/api/reference/); for scripts and reports in Python see
+[botlum/botlum-api-examples](https://github.com/botlum/botlum-api-examples).
 
 ## Engines
 
@@ -146,6 +147,7 @@ Free without an account:
 - [Getting started](https://botlum.com/docs/getting-started/) · [How visibility is measured](https://botlum.com/docs/visibility/) · [Answers and sources](https://botlum.com/docs/answers-and-sources/)
 - Botlum for [SaaS](https://botlum.com/for/saas/), [e-commerce](https://botlum.com/for/ecommerce/), [B2B](https://botlum.com/for/b2b/), [local business](https://botlum.com/for/local-business/) and [agencies](https://botlum.com/for/agencies/)
 - Glossary: [AI visibility](https://botlum.com/docs/glossary/ai-visibility/), [GEO](https://botlum.com/docs/glossary/geo/), [AEO](https://botlum.com/docs/glossary/aeo/), [share of voice](https://botlum.com/docs/glossary/share-of-voice/)
+- [Python examples for the API](https://github.com/botlum/botlum-api-examples): CSV and pandas exports, competitors, source gaps, a weekly Slack report
 - [Tutorials](https://botlum.com/tutorials/) · [Compare Botlum](https://botlum.com/compare/) · [FAQ](https://botlum.com/docs/faq/)
 
 ## Support
