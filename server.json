@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.botlum/botlum",
+  "title": "Botlum",
+  "description": "AI visibility (GEO): which brands ChatGPT, Gemini, Google AI and other engines recommend, and why",
+  "version": "1.0.0",
+  "websiteUrl": "https://botlum.com/docs/api/",
+  "icons": [
+    {
+      "src": "https://botlum.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dash.botlum.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional when your MCP client signs in with OAuth. Otherwise 'Bearer <API key>' from the API and MCP page of your Botlum workspace.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
