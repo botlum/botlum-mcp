@@ -21,6 +21,8 @@
   <a href="https://glama.ai/mcp/connectors/com.botlum/botlum"><img src="https://glama.ai/mcp/connectors/com.botlum/botlum/badges/score.svg" alt="Botlum MCP connector on Glama"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-botlum-botlum-mcp-c3ffe62e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-botlum-botlum-mcp-c3ffe62e)
+
 ---
 
 [Botlum](https://botlum.com/) is an AI visibility tracker (GEO / AEO). It asks AI engines the questions your customers ask, every day, and
